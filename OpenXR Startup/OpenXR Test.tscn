@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://c2g6jh3iaih1k"]
+[gd_scene format=3 uid="uid://c2g6jh3iaih1k"]
 
 [ext_resource type="PackedScene" uid="uid://cyb2l1vcms8n0" path="res://addons/Godot-OpenXR-Startup/OpenXR Startup/CameraRig.tscn" id="3_4uji2"]
 
@@ -40,33 +40,33 @@ albedo_color = Color(0, 0.615686, 0.905882, 1)
 material = SubResource("StandardMaterial3D_gkt40")
 size = Vector3(2, 2, 2)
 
-[node name="Node3D" type="Node3D"]
+[node name="Node3D" type="Node3D" unique_id=1735777517]
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=791875755]
 environment = SubResource("Environment_k6jgy")
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=537057394]
 transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
 shadow_enabled = true
 
-[node name="Ground" type="MeshInstance3D" parent="."]
+[node name="Ground" type="MeshInstance3D" parent="." unique_id=1144874870]
 mesh = SubResource("PlaneMesh_4jq7f")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Ground"]
+[node name="StaticBody3D" type="StaticBody3D" parent="Ground" unique_id=1939545126]
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground/StaticBody3D" unique_id=1582739406]
 shape = SubResource("BoxShape3D_pdql6")
 
-[node name="Crate" type="MeshInstance3D" parent="."]
+[node name="Crate" type="MeshInstance3D" parent="." unique_id=333689081]
 transform = Transform3D(0.68215, -0.00090992, 0.731211, 0.000608157, 1, 0.000677048, -0.731212, -1.71847e-05, 0.682151, -2.9907, 0.499887, 2.26291)
 mesh = SubResource("BoxMesh_7ge5f")
 
-[node name="Crate2" type="MeshInstance3D" parent="."]
+[node name="Crate2" type="MeshInstance3D" parent="." unique_id=688609148]
 transform = Transform3D(-0.10413, -0.00090992, 0.994563, -0.000111814, 1, 0.000903187, -0.994564, -1.71847e-05, -0.10413, -2.09256, 0.500113, -2.24362)
 mesh = SubResource("BoxMesh_7ge5f")
 
-[node name="BigCrate" type="MeshInstance3D" parent="."]
+[node name="BigCrate" type="MeshInstance3D" parent="." unique_id=360419848]
 transform = Transform3D(0.960333, 0, 0.278857, 0, 1, 0, -0.278857, 0, 0.960333, 2.89207, 1, 1.12391)
 mesh = SubResource("BoxMesh_sns0x")
 
-[node name="CameraRig" parent="." instance=ExtResource("3_4uji2")]
+[node name="CameraRig" parent="." unique_id=658441837 instance=ExtResource("3_4uji2")]
